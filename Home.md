@@ -1,1 +1,1 @@
-Welcome to the my_note wiki!
+直接用这个Wiki来写日记了
