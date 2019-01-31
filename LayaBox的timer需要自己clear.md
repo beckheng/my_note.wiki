@@ -1,2 +1,0 @@
-因为visible设置为false或者是removeSelf()的话,timer还是会继续在跑的
-而destroy(true)则会同时销毁timer的
