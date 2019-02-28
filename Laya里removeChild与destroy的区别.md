@@ -1,4 +1,0 @@
-removeChild只是从场景里把对象移除,实际上对象还是在运行的.这个可以在doUpdate里面验证.
-destroy则是真正会把对象销毁,包括了一系列的操作:从场景移除,清除相关的timer这些.
-
-用destroy或者removeChild,都视乎情况把对象设置为null
