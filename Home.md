@@ -1,1 +1,1 @@
-Welcome to the my_note wiki!
+欢迎来"知识星球"找我:"游戏创作"
